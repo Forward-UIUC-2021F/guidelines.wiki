@@ -35,7 +35,8 @@ After training, we evaluate the model and use it to classify the test documents 
 
 
 
-### References: include links related to datasets and papers describing any of the methodologies models you used. E.g. 
+### References: 
+include links related to datasets and papers describing any of the methodologies models you used. E.g. 
 
 * Dataset: https://www.kaggle.com/Cornell-University/arxiv 
 * BERT paper: Jacob Devlin, Ming-Wei Chang, Kenton Lee, & Kristina Toutanova. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding.
