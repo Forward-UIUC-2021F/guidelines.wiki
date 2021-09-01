@@ -12,7 +12,7 @@ Inp = (D_train, L_train, D_test, C)
 ### Dataset: 
 Include what specific dataset you will use here (e.g. dataset of arxiv cs papers from Kaggle).
 
-Output: Similar to the input section, a detailed description of the output. For example a class, c_i, for each document from our input from C 
+## Output: Similar to the input section, a detailed description of the output. For example a class, c_i, for each document from our input from C 
 
 Out = {c_1, c_2, …, c_m } 	where c_i from C 
 
