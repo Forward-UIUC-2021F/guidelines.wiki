@@ -25,7 +25,7 @@ After training, we evaluate the model and use it to classify the test documents 
 
 
 
-
+![design architecture](https://github.com/Forward-UIUC-2021F/guidelines/blob/main/wiki_images/sample-design.png)
 
 
 
