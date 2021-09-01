@@ -9,7 +9,7 @@ C = {1, 2, …, h }
 
 Inp = (D_train, L_train, D_test, C)
 
-#### Dataset: 
+* Dataset: 
 Include what specific dataset you will use here (e.g. dataset of arxiv cs papers from Kaggle).
 
 ### Output: 
