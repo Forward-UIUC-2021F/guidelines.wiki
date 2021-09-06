@@ -3,11 +3,11 @@ Welcome to the guidelines wiki! We have several instructions / templates below t
 Please make sure to create your own (public) repo for your module under this organization and include all documentation within your module's repo (as .md files). Everyone's current module assignment is listed below. 
 
 * **Chen Si**: domain-relevant keyword extraction
-* **Haoxiang Sun**: 
+* **Haoxiang Sun**: keyword de-duplication (stemming, embedding)
 * **Sanjana Sarkar**: OAG Database and API
 
 * **Kshitij Sinha**: find top papers for some input keyword
-* **Matt Kurapatti**: random forest tutorial classifier (Google Scholar)
+* **Matt Kurapatti**: tutorial and survey finding for specific keywords
 * **Rohan Prakash**: professor profile scraper 
 
 * **Zicheng Ma**: random forest course and website finder
