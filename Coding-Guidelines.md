@@ -91,16 +91,16 @@ In the above Python code snippet, the various clauses of the SQL statements are 
 
 ```
 test_sql = “””
-> SELECT publication_id, parent_id, 
-MAX(npmi * citation) AS publ_kw_score
+    SELECT publication_id, parent_id, 
+    MAX(npmi * citation) AS publ_kw_score
 
-FROM Publication_Author 
-JOIN Publication_FoS ON publication_id = publication_mag_id
-JOIN Publication ON Publication.id = publication_id 
-JOIN Top_Keywords ON FoS_id = Top_Keywords.id 
+    FROM Publication_Author 
+    JOIN Publication_FoS ON publication_id = publication_mag_id
+    JOIN Publication ON Publication.id = publication_id 
+    JOIN Top_Keywords ON FoS_id = Top_Keywords.id 
 
-WHERE author_id = %s
-GROUP BY publication_id, parent_id 
+    WHERE author_id = %s
+    GROUP BY publication_id, parent_id 
 “””
  
 cur.execute(test_sql)
@@ -111,22 +111,22 @@ Another different, but still well-formatted SQL statement:
 
 ```
 test_sql = “””
-SELECT 
-publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
+    SELECT 
+        publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
 
-FROM 
-Publication_Author 
-JOIN 
-Publication_FoS ON publication_id = publication_mag_id
-JOIN 
-Publication ON Publication.id = publication_id 
-JOIN 
-Top_Keywords ON FoS_id = Top_Keywords.id 
+    FROM 
+        Publication_Author 
+    JOIN 
+        Publication_FoS ON publication_id = publication_mag_id
+    JOIN 
+        Publication ON Publication.id = publication_id 
+    JOIN 
+        Top_Keywords ON FoS_id = Top_Keywords.id 
 
-WHERE 
-author_id = %s
-GROUP BY 
-publication_id, parent_id 
+    WHERE 
+        author_id = %s
+    GROUP BY 
+        publication_id, parent_id 
 “””
  
 cur.execute(test_sql)
