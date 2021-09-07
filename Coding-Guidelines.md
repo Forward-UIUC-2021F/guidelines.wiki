@@ -140,7 +140,7 @@ Everyone’s coding style will be slightly different, but whatever format you us
 
 Command of Github is an essential skill to maintain code. Use commits to save your work at appropriate intervals with descriptive commit messages. Try to keep commit messages short (relative to code comments). 
 
-Use .gitignore for large datafiles, and package files. Use git branches when working on a feature that might take a while to implement and whose development would interfere with your module’s current functionality. 
+Use `.gitignore` for large datafiles, and package files. Use git branches when working on a feature that might take a while to implement and whose development would interfere with your module’s current functionality. 
 
 Avoid using multiple copies of the same file for versioning, use Github for versioning instead. 
 
@@ -151,7 +151,7 @@ Avoid using multiple copies of the same file for versioning, use Github for vers
 
 Employ folders with descriptive names and proper grouping of files to allow other users to easily find and navigate your code. For example, put all the data files under one folder. The structure of everyone’s module will vary. 
 
-Always use include a README with general descriptions of the project file structure. 
+Always use include a `README.txt` with general descriptions of the project file structure. 
 
 Maintain a requirements.txt file for all python modules (for dependencies installation). You can always test whether your requirements.txt has covered everything by creating a new Python virtual environment, activating it, then running pip install -r requirements.txt, and finally, trying running your module in this virtual environment. If your module runs without error, you have most likely included all dependencies. 
 
