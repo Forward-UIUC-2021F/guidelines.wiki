@@ -11,17 +11,17 @@ https://www.python.org/dev/peps/pep-0008/
 
 I have highlighted some of the basics below:
 Variables are named using snake_case
-Example:	num_papers, word_to_idx 
+Example:	`num_papers, word_to_idx` 
 
-Functions are also named using 	snake_case(args)
-Module level constants use	CAPS_WITH_SPACES = 2
-Python classes follow		class MyClassCapsWords:  
+Functions are also named using 	`snake_case(args)`
+Module level constants use	`CAPS_WITH_SPACES = 2`
+Python classes follow		`class MyClassCapsWords:`  
 
 Try to use full sentences while commenting, capitalize the first letter. Indent comment to the same level as the code being referred to. There are two types of comments:
 
 Multiline comments (A.K.A. docstrings): used to document all important, modular components in python (i.e. modules, functions, classes, and methods). Example: 
 
-```
+`
 def complex(real=0.0, imag=0.0):
     """Form a complex number.
 
@@ -32,7 +32,7 @@ def complex(real=0.0, imag=0.0):
     if imag == 0.0 and real == 0.0:
         return complex_zero
     ... 
-```
+`
 
 Single line comments: used to document snippets of codes within modular components. Example: 
 # Convert and store paper information
