@@ -21,7 +21,7 @@ Try to use full sentences while commenting, capitalize the first letter. Indent 
 
 Multiline comments (A.K.A. docstrings): used to document all important, modular components in python (i.e. modules, functions, classes, and methods). Example: 
 
-`
+```
 def complex(real=0.0, imag=0.0):
     """Form a complex number.
 
@@ -32,9 +32,11 @@ def complex(real=0.0, imag=0.0):
     if imag == 0.0 and real == 0.0:
         return complex_zero
     ... 
-`
+```
 
 Single line comments: used to document snippets of codes within modular components. Example: 
+
+```
 # Convert and store paper information
 papers = []
 for entity in entities:
@@ -44,6 +46,7 @@ for entity in entities:
         papers.append(paper)
 
 return papers
+```
 
 	
 Use descriptive names for function and variables. 
@@ -58,9 +61,9 @@ if author_id is None
 
 When transforming each element of an array, considering using the following shorthand notation (easier to use and improves readability as opposed to for loops):
 
-	author_names = [t[0] for t in author_tuples]
-
-
+```
+author_names = [t[0] for t in author_tuples]
+```
 
 
 
@@ -74,20 +77,21 @@ Many of your modules may need to interact with a database, which means you will 
 
 Examples of bad SQL statement formatting: 
 
-
+```
 test_sql = “SELECT publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
 FROM Publication_Author JOIN Publication_FoS ON publication_id = publication_mag_id
 JOIN Publication ON Publication.id = publication_id JOIN Top_Keywords ON FoS_id = Top_Keywords.id WHERE author_id = %s
 GROUP BY publication_id, parent_id”
  
 cur.execute(test_sql)
+```
 
 
 In the above Python code snippet, the various clauses of the SQL statements are jumbled and hard to distinguish. Indentation and line breaks are not used. Below are examples of good SQL formatting: 
 
-
+```
 test_sql = “””
-SELECT publication_id, parent_id, 
+> SELECT publication_id, parent_id, 
 MAX(npmi * citation) AS publ_kw_score
 
 FROM Publication_Author 
@@ -100,10 +104,12 @@ GROUP BY publication_id, parent_id
 “””
  
 cur.execute(test_sql)
+```
 
 
 Another different, but still well-formatted SQL statement: 
 
+```
 test_sql = “””
 SELECT 
 publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
@@ -124,6 +130,7 @@ publication_id, parent_id
 “””
  
 cur.execute(test_sql)
+```
 
 
 Everyone’s coding style will be slightly different, but whatever format you use for writing your SQL statements, make sure it is very readable and structured. 
