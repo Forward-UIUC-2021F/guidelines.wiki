@@ -21,6 +21,7 @@ Try to use full sentences while commenting, capitalize the first letter. Indent 
 
 Multiline comments (A.K.A. docstrings): used to document all important, modular components in python (i.e. modules, functions, classes, and methods). Example: 
 
+```
 def complex(real=0.0, imag=0.0):
     """Form a complex number.
 
@@ -31,6 +32,7 @@ def complex(real=0.0, imag=0.0):
     if imag == 0.0 and real == 0.0:
         return complex_zero
     ... 
+```
 
 Single line comments: used to document snippets of codes within modular components. Example: 
 # Convert and store paper information
