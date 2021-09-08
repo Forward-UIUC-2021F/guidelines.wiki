@@ -11,7 +11,7 @@ Please make sure to create your own (public) repo for your module under this org
 * **Rohan Prakash**: professor profile scraper 
 
 * **Zicheng Ma**: course and educational website finder for keyword
-* **Zhenke Chen**: answering questions related to keyword from webpages on google
+* **Zhenke Chen**: answering questions related to keywords using google
 
 * **Bhavesh Manivannan**: publication consolidator 
 * **Angeline Prabakar**: keyword timeline usage
