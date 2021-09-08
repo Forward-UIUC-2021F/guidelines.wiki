@@ -10,7 +10,7 @@ Please make sure to create your own (public) repo for your module under this org
 * **Matt Kurapatti**: tutorial and survey finding for specific keywords
 * **Rohan Prakash**: professor profile scraper 
 
-* **Zicheng Ma**: random forest course and website finder
+* **Zicheng Ma**: course and educational website finder for keyword
 * **Zhenke Chen**: 
 
 * **Bhavesh Manivannan**: publication consolidator 
