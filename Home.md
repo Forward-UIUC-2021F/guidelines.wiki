@@ -6,7 +6,7 @@ Please make sure to create your own (public) repo for your module under this org
 * **Haoxiang Sun**: keyword de-duplication (stemming, embedding)
 * **Sanjana Sarkar**: OAG Database and API
 * **Xiaonan Sun**: Dashboard/chart db explorer 
-
+\
 
 * **Kshitij Sinha**: find top papers for some input keyword
 * **Matt Kurapatti**: tutorial and survey finding for specific keywords
