@@ -7,16 +7,16 @@ Please make sure to create your own (public) repo for your module under this org
 * **Sanjana Sarkar**: OAG Database and API
 * **Xiaonan Sun**: Dashboard/chart db explorer 
 
-\
+
 * **Kshitij Sinha**: find top papers for some input keyword
 * **Matt Kurapatti**: tutorial and survey finding for specific keywords
 * **Rohan Prakash**: professor profile scraper 
 
-\
+
 * **Zicheng Ma**: course and educational website finder for keyword
 * **Zhenke Chen**: answering questions related to keywords using google
 
-\
+
 * **Bhavesh Manivannan**: publication consolidator 
 * **Angeline Prabakar**: keyword timeline usage
 * **Naifu Zheng**: example sentences where keyword is used.
