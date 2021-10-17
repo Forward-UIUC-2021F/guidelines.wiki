@@ -1,7 +1,7 @@
 ## Why use pull requests?
 Github pull requests are our main means of conducting code reviews: they allow others to review and comment on specific parts of your code.
 
-## How to create a pull request
+## How to create a pull request?
 Depending on your situation, you will need to follow different steps: 
 
 * If you have already committed the changes / additions to your code that you want review to you main branch: soft reset your repo’s main branch, create a new branch, and commit your code in your new branch. See below link for details:
