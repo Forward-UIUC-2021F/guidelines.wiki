@@ -4,14 +4,14 @@ Include a brief summary of your module here. For example: this module is respons
 Describe all functions / classes that will be available to users of your module. You can think of it like creating documentation comments for the functions of your package. Be sure to also include a short description of what task your function is responsible for it is not appropriate. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
 
 * Takes as input a single string representing a document and outputs confidence scores for each possible class / field in a dictionary
-```
+```python
     def classify_doc(doc):
         ... 
         return { 'cs': cs_score, 'math': math_score, ..., 'chemistry': chemistry_score }
 ```
 
 * Outputs the weights as a numpy array of shape `(num_classes, num_features)` of the trained neural network 
-```
+```python
     def get_nn_weights():
         ...
         return W
