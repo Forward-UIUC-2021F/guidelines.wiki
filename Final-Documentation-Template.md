@@ -19,31 +19,42 @@ It is very important to also include an overall breakdown of your repo's file st
 your-repo-name/
     - requirements.txt
     - data/ 
+        -- eval_articles.csv
         -- train_articles.csv
         -- Keywords_Springer.csv
     - trained_models/
         -- best.model
     - src/
-        -- component1/
+        -- create_train_data/
             --- file1.py 
             --- file2.py
-        -- component2/
+        -- train.py
+        -- classify_articles/
             --- file3.py
    - tests/
        -- data_preprocess.py
 ```
 
-Add a text description here describing what is contained in each folder. 
+Make sure text description here describing what is contained in the main folders / components of your repo. If a user needs to modify files
+to create the input for your module, include those files as well:
+* `src/create_train_data/`: fetches and pre-processes articles
+* `src/train.py`: trains model from pre-processed data
+* `src/classify_articles/`: runs trained model on input data
+* `data/eval_artcles.csv`: articles that will be classified (each row should include an 'id', and 'title')
+
 
 
 ## Functional Design (Usage)
-Describe all functions / classes that will be available to users of your module. You can think of it like creating documentation comments for the functions of your package. Be sure to also include a short description of what task your function is responsible for it is not appropriate. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
+Describe all functions / classes that will be available to users of your module. This section should be oriented towards users who want to _apply_ your module! This means that you should not include internal functions that won't be useful to the user in this section. You can think of it like creating a documentation for the functions of your package. Be sure to also include a short description of what task your function is responsible for it is not appropriate. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
 
 * Takes as input a single string representing a document and outputs confidence scores for each possible class / field in a dictionary
 ```python
-    def classify_doc(doc):
+    def classify_docs(docs):
         ... 
-        return { 'cs': cs_score, 'math': math_score, ..., 'chemistry': chemistry_score }
+        return [
+            { 'cs': cs_score, 'math': math_score, ..., 'chemistry': chemistry_score },
+            ...
+        ]
 ```
 
 * Outputs the weights as a numpy array of shape `(num_classes, num_features)` of the trained neural network 
@@ -52,6 +63,8 @@ Describe all functions / classes that will be available to users of your module.
         ...
         return W
 ```
+
+
 
 
 ## Algorithmic Design 
