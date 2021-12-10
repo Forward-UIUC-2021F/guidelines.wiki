@@ -64,9 +64,8 @@ Describe all functions / classes that will be available to users of your module.
         return W
 ```
 
-
-Also make sure to include a video showing how to use your module / your module in action! 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hjMx8EuyZJ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+## Demo video
+Make sure to include a video showing your module in action and how to use it in this section. Github Pages doesn't support this so I am unable to do this here. However, this can be done in your README.md files of your own repo. Follow instructions [here](https://stackoverflow.com/questions/4279611/how-to-embed-a-video-into-github-readme-md) of the accepted answer 
 
 
 ## Algorithmic Design 
@@ -78,14 +77,20 @@ After training, we run the trained model to classify the test documents into one
 
 
 
-![design architecture](https://github.com/Forward-UIUC-2021F/guidelines/blob/main/wiki_images/sample-design.png)
+![design architecture](https://github.com/Forward-UIUC-2021F/guidelines/blob/main/template_diagrams/sample-design.png)
 
 
 
 
 
+## Issues and Future Work
 
+In this section, please list all know issues, limitations, and possible areas for future improvement.
 
+* High false negative rate for document classier. 
+* Over 10 min run time for one page text.
+* Replace linear text search with a more efficient text indexing library (such as whoosh)
+* Include an extra label of "no class" if all confidence scores low. 
 
 
 ## References: 
