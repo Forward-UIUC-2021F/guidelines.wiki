@@ -65,6 +65,8 @@ Describe all functions / classes that will be available to users of your module.
 ```
 
 
+Also make sure to include a video showing how to use your module / your module in action! 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hjMx8EuyZJ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 ## Algorithmic Design 
