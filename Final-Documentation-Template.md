@@ -35,7 +35,7 @@ your-repo-name/
        -- data_preprocess.py
 ```
 
-Make sure text description here describing what is contained in the main folders / components of your repo. If a user needs to modify files
+Make sure to include text description here describing what is contained in the main folders / components of your repo. If a user needs to modify files
 to create the input for your module, include those files as well:
 * `src/create_train_data/`: fetches and pre-processes articles
 * `src/train.py`: trains model from pre-processed data
