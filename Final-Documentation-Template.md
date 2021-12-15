@@ -32,11 +32,10 @@ your-repo-name/
         -- classify_articles/
             --- file3.py
    - tests/
-       -- data_preprocess.py
+       -- data_preprocess_test.py
 ```
 
-Make sure to include text description here describing what is contained in the main folders / components of your repo. If a user needs to modify files
-to create the input for your module, include those files as well:
+Make sure to include text description here describing of all the important files / componenets in your repo. 
 * `src/create_train_data/`: fetches and pre-processes articles
 * `src/train.py`: trains model from pre-processed data
 * `src/classify_articles/`: runs trained model on input data
@@ -48,7 +47,7 @@ Go to [our shared google Drive space](https://drive.google.com/drive/folders/1rx
 
 
 ## Functional Design (Usage)
-Describe all functions / classes that will be available to users of your module. This section should be oriented towards users who want to _apply_ your module! This means that you should not include internal functions that won't be useful to the user in this section. You can think of it like creating a documentation for the functions of your package. Be sure to also include a short description of what task your function is responsible for it is not appropriate. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
+Describe all functions / classes that will be available to users of your module. This section should be oriented towards users who want to _apply_ your module! This means that you should not include internal functions that won't be useful to the user in this section. You can think of it like creating a documentation for the functions of your package. Be sure to also include a short description of what task your function is responsible for if it is not apparent. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
 
 * Takes as input a single string representing a document and outputs confidence scores for each possible class / field in a dictionary
 ```python
