@@ -27,7 +27,7 @@ After training, we run the trained model to classify the test documents into one
 
 
 
-![design architecture](https://github.com/Forward-UIUC-2021F/guidelines/blob/main/wiki_images/sample-design.png)
+![design architecture](https://github.com/Forward-UIUC-2021F/guidelines/blob/main/template_diagrams/sample-design.png)
 
 
 
