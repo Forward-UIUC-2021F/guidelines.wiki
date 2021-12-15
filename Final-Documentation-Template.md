@@ -26,13 +26,15 @@ your-repo-name/
         -- best.model
     - src/
         -- create_train_data/
-            --- file1.py 
-            --- file2.py
+            --- query_google.py 
+            --- extract_from_url.py
         -- train.py
         -- classify_articles/
-            --- file3.py
+            --- main.py
+            --- utils.py
    - tests/
        -- data_preprocess_test.py
+       -- eval_pretrained_model_test.py
 ```
 
 Make sure to include text description here describing of all the important files / componenets in your repo. 
