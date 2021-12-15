@@ -42,6 +42,9 @@ to create the input for your module, include those files as well:
 * `src/classify_articles/`: runs trained model on input data
 * `data/eval_artcles.csv`: articles that will be classified (each row should include an 'id', and 'title')
 
+### Important 
+Go to [our shared google Drive space](https://drive.google.com/drive/folders/1rxPAdGTVcl-Xo6uuFovdKcCw5_FEaXIC?usp=sharing) and create a folder with the format `FirstnameLastName-Projectname` (e.g. `AshutoshUkey-KeywordTrie`). In here, make sure to include a zipped copy of any data files related to your module (including `.sql` dumps of necessary databases) as well as a backup zipped copy of your Github repo (i.e. all the files you upload to Github).
+
 
 
 ## Functional Design (Usage)
