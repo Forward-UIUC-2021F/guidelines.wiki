@@ -16,7 +16,7 @@ pip install -r requirements.txt
 It is very important to also include an overall breakdown of your repo's file structure. Let people know what is in each directory and where to look if they need something specific. This will also let users know how your repo needs to structured so that your module can work properly
 
 ```
-your-repo-name/
+firstname-lastname-repo-name/
     - requirements.txt
     - data/ 
         -- eval_articles.csv
